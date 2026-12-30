@@ -2,10 +2,7 @@
 
 <br>
 
-<a href="https://github.com/jaritsu"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jaritsu/.github/main/profile/assets/switch-en-dark.svg">
-  <img src="https://raw.githubusercontent.com/jaritsu/.github/main/profile/assets/switch-en-light.svg" width="168" alt="한국어로 보기">
-</picture></a>
+<a href="https://github.com/jaritsu"><img src="https://raw.githubusercontent.com/jaritsu/.github/main/profile/assets/switch-en.svg" width="168" alt="한국어로 보기"></a>
 
 <br><br>
 

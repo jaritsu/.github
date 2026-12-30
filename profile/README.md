@@ -2,10 +2,7 @@
 
 <br>
 
-<a href="https://github.com/jaritsu/.github/blob/main/profile/README.en.md"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jaritsu/.github/main/profile/assets/switch-ko-dark.svg">
-  <img src="https://raw.githubusercontent.com/jaritsu/.github/main/profile/assets/switch-ko-light.svg" width="168" alt="Read in English">
-</picture></a>
+<a href="https://github.com/jaritsu/.github/blob/main/profile/README.en.md"><img src="https://raw.githubusercontent.com/jaritsu/.github/main/profile/assets/switch-ko.svg" width="168" alt="Read in English"></a>
 
 <br><br>
 
