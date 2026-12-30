@@ -2,6 +2,13 @@
 
 <br>
 
+<a href="https://github.com/jaritsu/.github/blob/main/profile/README.en.md"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jaritsu/.github/main/profile/assets/switch-ko-dark.svg">
+  <img src="https://raw.githubusercontent.com/jaritsu/.github/main/profile/assets/switch-ko-light.svg" width="168" alt="Read in English">
+</picture></a>
+
+<br><br>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jaritsu/.github/main/profile/assets/logo-dark.svg">
   <img src="https://raw.githubusercontent.com/jaritsu/.github/main/profile/assets/logo-light.svg" width="96" alt="Jaritsu Studio">
