@@ -9,16 +9,16 @@
 
 <br><br><br>
 
-<h3>A comma for the world.</h3>
+<h3>세상에 쉼표를 찍다</h3>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jaritsu/.github/main/profile/assets/number-dark.svg">
-  <img src="https://raw.githubusercontent.com/jaritsu/.github/main/profile/assets/number-light.svg" width="480" alt="1000000000 becomes 1,000,000,000">
+  <img src="https://raw.githubusercontent.com/jaritsu/.github/main/profile/assets/number-light.svg" width="480" alt="1000000000이 1,000,000,000이 되는 애니메이션">
 </picture>
 
-The world is made of numbers.<br>
-The bigger they get, the harder they are to read.<br>
-So we put a comma every three digits.
+세상은 숫자로 이루어져 있습니다.<br>
+숫자는 커질수록 읽기 어려워집니다.<br>
+그래서 우리는 세 자리마다 쉼표를 찍습니다.
 
 <br>
 
