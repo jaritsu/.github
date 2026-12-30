@@ -1,29 +1,20 @@
 <div align="center">
 
-  ![Jaritsu Studio](https://capsule-render.vercel.app/api?type=venom&text=Jaritsu%20Studio&fontColor=352f36&stroke=e5e5e5&animation=fadeIn&color=timeGradient&height=200)
+<br>
 
-  <h3>A comma for the world.</h3>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jaritsu/.github/main/profile/assets/logo-dark.svg">
+  <img src="https://raw.githubusercontent.com/jaritsu/.github/main/profile/assets/logo-light.svg" width="120" alt="Jaritsu Studio">
+</picture>
 
-  <p>
-    The world is made of numbers.<br/>
-    The bigger they get, the harder they are to read.<br/>
-    So we put a comma every three digits.
-  </p>
+<br>
 
-  <br/>
+# 세상에 쉼표를 찍다
 
-  <a href="mailto:jaritsu.studio@gmail.com"><img src="https://img.shields.io/badge/Gmail-352f36?logo=gmail&logoColor=EA4335" alt="Gmail"/></a>
+세상은 숫자로 이루어져 있습니다.<br>
+숫자는 커질수록 읽기 어려워집니다.<br>
+그래서 우리는 세 자리마다 쉼표를 찍습니다.
 
-  <br/>
-
-  <img src="https://img.shields.io/badge/Swift-352f36?logo=swift&logoColor=F05138" alt="Swift"/>
-  <img src="https://img.shields.io/badge/SwiftUI-352f36?logo=swift&logoColor=0D96F6" alt="SwiftUI"/>
-  <img src="https://img.shields.io/badge/iOS-352f36?logo=apple&logoColor=FFFFFF" alt="iOS"/>
-  <br/>
-  <img src="https://img.shields.io/badge/Xcode-352f36?logo=xcode&logoColor=147EFB" alt="Xcode"/>
-  <img src="https://img.shields.io/badge/Git-352f36?logo=git&logoColor=F05032" alt="Git"/>
-  <img src="https://img.shields.io/badge/GitHub-352f36?logo=github&logoColor=FFFFFF" alt="GitHub"/>
-
-  <br/>
+<br>
 
 </div>
