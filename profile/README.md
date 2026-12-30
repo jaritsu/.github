@@ -1,0 +1,20 @@
+<div align="center">
+
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jaritsu/.github/main/profile/assets/logo-dark.svg">
+  <img src="https://raw.githubusercontent.com/jaritsu/.github/main/profile/assets/logo-light.svg" width="120" alt="Jaritsu Studio">
+</picture>
+
+<br>
+
+# 세상에 쉼표를 찍다
+
+세상은 숫자로 이루어져 있습니다.<br>
+숫자는 커질수록 읽기 어려워집니다.<br>
+그래서 우리는 세 자리마다 쉼표를 찍습니다.
+
+<br>
+
+</div>
